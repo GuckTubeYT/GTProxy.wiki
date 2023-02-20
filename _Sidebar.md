@@ -1,2 +1,8 @@
 **Wiki**
 - [Home](https://github.com/GuckTubeYT/GTProxy/wiki/)
+
+**Building the Project**
+- [Codeblocks (Windows Version)](https://github.com/GuckTubeYT/GTProxy/wiki/Building-the-Project#codeblocks-windows-version)
+- [Manual Build (GCC Windows Version)](https://github.com/GuckTubeYT/GTProxy/wiki/Building-the-Project#manual-build-gcc-windows-version)
+- [Manual Build (Linux Version)](https://github.com/GuckTubeYT/GTProxy/wiki/Building-the-Project#manual-build-linux-version)
+- [Manual Build (Android Version)](https://github.com/GuckTubeYT/GTProxy/wiki/Building-the-Project#manual-build-android-version)
