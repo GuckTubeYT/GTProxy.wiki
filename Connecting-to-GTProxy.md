@@ -13,6 +13,7 @@ Now, on this page will tell you how to Connecting to GTProxy
 3. and then, type `127.0.0.1 www.growtopia1.com` and `127.0.0.1 www.growtopia2.com` on hosts, and it will like this
 
 ![image](https://user-images.githubusercontent.com/56192597/220095198-bb90085d-bfde-42d4-b716-30b945cb7a04.png)
+
 4. press CTRL + X to save the file, and then, you can run the proxy
 
 # Android (Without root)
