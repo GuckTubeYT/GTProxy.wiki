@@ -6,3 +6,8 @@
 - [Manual Build (GCC Windows Version)](https://github.com/GuckTubeYT/GTProxy/wiki/Building-the-Project#manual-build-gcc-windows-version)
 - [Manual Build (Linux Version)](https://github.com/GuckTubeYT/GTProxy/wiki/Building-the-Project#manual-build-linux-version)
 - [Manual Build (Android Version)](https://github.com/GuckTubeYT/GTProxy/wiki/Building-the-Project#manual-build-android-version)
+
+**Connecting to GTProxy**
+- [Windows](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#windows)
+- [Linux](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#linux)
+- [Android (Without root)](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#android-without-root)
