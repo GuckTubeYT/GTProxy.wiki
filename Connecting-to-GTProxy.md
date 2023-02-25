@@ -17,6 +17,7 @@ Now, on this page will tell you how to Connecting to GTProxy
 4. press CTRL + X to save the file, and then, you can run the proxy
 
 # Android (Without root)
+
 1. Download and Install PowerTunnel-Android [here](https://github.com/krlvm/PowerTunnel-Android/releases/)
 2. After download and install PowerTunnel-Android, Download PowerTunnel-WebRedirect Plugin [here](https://github.com/GuckTubeYT/PowerTunnel-WebRedirect)
 3. To add the plugin, open PowerTunnel app, and then press Plugins <img width="15" alt="Screenshot 2023-02-15 070749" src="https://user-images.githubusercontent.com/56192597/218891777-6fc0be5c-13ad-49dd-8bcd-a578085fdc49.png">
@@ -28,3 +29,5 @@ Now, on this page will tell you how to Connecting to GTProxy
 8. now you can start the PowerTunnel
 9. after start the PowerTunnel, goto httpService, and then change port to 8080 at [line 163](https://github.com/GuckTubeYT/GTProxy/blob/d79049d48f7ace68a967ebfb8145ffce8a25174f/httpService.c#L163)
 10. after change the port, build (type `bash build.sh`) and then you can run the proxy `./proxy`
+
+- If you still dont understand, you can watch this video https://youtu.be/GRho3wUTuKY
