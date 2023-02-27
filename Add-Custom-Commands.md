@@ -17,7 +17,7 @@ else if (includeStr(commandText, "/helloworld", 11)) {
 ```c
 else if (includeStr(commandText, "/yourcommand", 12)) {
     // your code here
-    break;
+    break; // dont forget to add break; code
 }
 ```
 - What is `12` for? that `12` is for `/yourcommand` length string
@@ -36,6 +36,6 @@ else if (includeStr(commandText, "/helloworld", 11)) {
 }
 else if (includeStr(commandText, "/yourcommand", 12)) {
     // your code here
-    break;
+    break; // dont forget to add break; code
 }
 ```
