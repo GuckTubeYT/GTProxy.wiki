@@ -1,4 +1,4 @@
-In this page will tell you how to create a custom commands
+In this page will tell you how to add custom commands
 
 1. to make custom commands, you must goto [events/eventClient.c](https://github.com/GuckTubeYT/GTProxy/blob/ff53836301f451d931806f2d9bbca9502116322b/events/eventClient.c#L79) file
 2. after you goto events/eventClient.c file, add `else if` at the end of `else if` blocks
