@@ -11,3 +11,6 @@
 - [Windows](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#windows)
 - [Linux](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#linux)
 - [Android (Without root)](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#android-without-root)
+
+**GTProxy Tutorial**
+- [Add Custom Commands](https://github.com/GuckTubeYT/GTProxy/wiki/Add-Custom-Commands)
