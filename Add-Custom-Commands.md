@@ -1,41 +1,69 @@
 In this page will tell you how to add custom commands
 
-1. to make custom commands, you must goto [events/eventClient.c](https://github.com/GuckTubeYT/GTProxy/blob/ff53836301f451d931806f2d9bbca9502116322b/events/eventClient.c#L79) file
+1. to make custom commands, you must goto [events/eventClient.c](https://github.com/GuckTubeYT/GTProxy/blob/6416588ce1c2a58990b2a3031906a919067a8108/events/eventClient.c#L75) file
 2. after you goto events/eventClient.c file, add `else if` at the end of `else if` blocks
 ```c
-if (includeStr(commandText, "/proxyhelp", 10)) {
+if (isStr(command[0], "/proxyhelp")) {
     sendPacket(3, "action|log\nmsg|>> Commands: /helloworld", clientPeer);
-    break;
 }
-else if (includeStr(commandText, "/helloworld", 11)) {
+else if (isStr(command[0], "/helloworld")) {
     sendPacket(3, "action|log\nmsg|`2Hello World", clientPeer);
-    break;
 }
-// add else if in here
+else if (isStr(command[0], "/testarg")) {
+    if (!command[1]) {
+        sendPacket(3, "action|log\nmsg|Please input argument", clientPeer);
+        free(command); // prevent memleak
+        break;
+    }
+    sendPacket(3, CatchMessage("action|log\nmsg|%s", command[1]), clientPeer);
+}
+// add else if here
+else enet_peerSend(event.packet, serverPeer);
 ```
 3. to make your own custom commands, make code like this
+- If you want to make custom commands without arguments
 ```c
-else if (includeStr(commandText, "/yourcommand", 12)) {
+else if (isStr(command[0], "/yourcommand")) {
     // your code here
-    break; // dont forget to add break; code
 }
 ```
-- What is `12` for? that `12` is for `/yourcommand` length string
-- Why every custom commands, added `break;`? because, if you remove `break;` code, it will send the `/yourcommand` text to growtopia server
-
-and then, the result code is like this
-
+- If you want to make custom commands with arguments
 ```c
-if (includeStr(commandText, "/proxyhelp", 10)) {
-    sendPacket(3, "action|log\nmsg|>> Commands: /helloworld /yourcommand", clientPeer);
-    break;
-}
-else if (includeStr(commandText, "/helloworld", 11)) {
-    sendPacket(3, "action|log\nmsg|`2Hello World", clientPeer);
-    break;
-}
-else if (includeStr(commandText, "/yourcommand", 12)) {
+else if (isStr(command[0], "/yourcommandwithargs")) {
+    if (!command[1]) {
+        sendPacket(3, "action|log\nmsg|your warning message here", clientPeer);
+        free(command); // prevent memleak
+        break;
+    }
     // your code here
-    break; // dont forget to add break; code
 }
+```
+and then, the result code is like this
+```c
+if (isStr(command[0], "/proxyhelp")) {
+    sendPacket(3, "action|log\nmsg|>> Commands: /helloworld", clientPeer);
+}
+else if (isStr(command[0], "/helloworld")) {
+    sendPacket(3, "action|log\nmsg|`2Hello World", clientPeer);
+}
+else if (isStr(command[0], "/testarg")) {
+    if (!command[1]) {
+        sendPacket(3, "action|log\nmsg|Please input argument", clientPeer);
+        free(command); // prevent memleak
+        break;
+    }
+    sendPacket(3, CatchMessage("action|log\nmsg|%s", command[1]), clientPeer);
+}
+else if (isStr(command[0], "/yourcommand")) {
+    // your code here
+}
+else if (isStr(command[0], "/yourcommandwithargs")) {
+    if (!command[1]) {
+        sendPacket(3, "action|log\nmsg|your warning message here", clientPeer);
+        free(command); // prevent memleak
+        break;
+    }
+    // your code here
+}
+else enet_peerSend(event.packet, serverPeer);
 ```
