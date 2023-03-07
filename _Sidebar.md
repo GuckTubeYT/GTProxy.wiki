@@ -13,4 +13,4 @@
 - [Android (Without root)](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#android-without-root)
 
 **GTProxy Tutorial**
-- [How to Add Custom Commands](https://github.com/GuckTubeYT/GTProxy/wiki/Add-Custom-Commands)
+- [How to Add Custom Commands](https://github.com/GuckTubeYT/GTProxy/wiki/How-to-Add-Custom-Commands)
