@@ -14,3 +14,4 @@
 
 **GTProxy Tutorial**
 - [How to Add Custom Commands](https://github.com/GuckTubeYT/GTProxy/wiki/How-to-Add-Custom-Commands)
+- [How to Send your own OnPacket](https://github.com/GuckTubeYT/GTProxy/wiki/How-to-Send-your-own-OnPacket)
