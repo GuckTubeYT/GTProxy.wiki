@@ -7,6 +7,6 @@ Example Code
 struct GameUpdatePacket gamePacket;
 memset(&gamePacket, 0, sizeof(GameUpdatePacket));
 gamePacket.type = 4;
-...
+// ...
 sendPacketRaw(&gamePacket, sizeof(GameUpdatePacket), peer);
 ```
