@@ -24,3 +24,11 @@ httpsPort=8080
 ```
 
 you dont need to create config.conf, because it will automatic create when you dont have config.conf
+
+# usingServerData
+
+Options = 0 (false) / 1 (true) 
+
+if you make it true (1), it will read server data (recommend for Real GT Server)
+
+if you make it false (0) it will read manualIP, manualPort, manualMeta (recommend for Growtopia Private Server)
