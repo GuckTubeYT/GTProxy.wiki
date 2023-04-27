@@ -27,8 +27,50 @@ you dont need to create config.conf, because it will automatic create when you d
 
 # usingServerData
 
-Options = 0 (false) / 1 (true) 
+Value = 0 (false) / 1 (true) 
 
-if you make it true (1), it will read server data (recommend for Real GT Server)
+if you set it true (1), it will read server data (recommend for Real GT Server)
 
-if you make it false (0) it will read manualIP, manualPort, manualMeta (recommend for Growtopia Private Server)
+if you set it false (0) it will read manualIP, manualPort, manualMeta (recommend for Growtopia Private Server)
+
+# serverDataIP
+
+Value = IP Address
+
+for read target server data for Real GT Server
+
+# manualIP
+
+Value = IP Address
+
+set target Growtopia Private Server IP Address
+
+# manualPort
+
+Value = Port (0-65535)
+
+set target Growtopia Private Server Port
+
+# manualMeta
+
+Value = String
+
+set target Growtopia Private Server Meta
+
+# usingNewPacket
+
+Value = 0 (false) / 1 (true)
+
+server using new packet (must use for Real GT Server)
+
+if the server need using new packet, set it true (1), if not, set it false (0)
+
+# httpsPort
+
+Value = Port (0-65535)
+
+set https server for proxy
+
+if you are using Laptop/PC, you can use 80
+
+if you are using android, you can use 8080 and using powertunnel
