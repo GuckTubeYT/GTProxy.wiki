@@ -12,6 +12,9 @@
 - [Linux](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#linux)
 - [Android (Without root)](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#android-without-root)
 
+[**Configuration File**](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File)
+
+
 **GTProxy Tutorial**
 - [How to Add Custom Commands](https://github.com/GuckTubeYT/GTProxy/wiki/How-to-Add-Custom-Commands)
 - [How to Send your own OnPacket](https://github.com/GuckTubeYT/GTProxy/wiki/How-to-Send-your-own-OnPacket)
