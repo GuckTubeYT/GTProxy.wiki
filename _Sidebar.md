@@ -13,6 +13,7 @@
 - [Android (Without root)](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#android-without-root)
 
 **Configuration File**
+- [Default Configuration File](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#default-configuration-file)
 
 **GTProxy Tutorial**
 - [How to Add Custom Commands](https://github.com/GuckTubeYT/GTProxy/wiki/How-to-Add-Custom-Commands)
