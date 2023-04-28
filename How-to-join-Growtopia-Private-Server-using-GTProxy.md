@@ -26,7 +26,7 @@ manualIP=127.0.0.1
 manualPort=17198
 manualMeta=yo hello world
 usingNewPacket=0
-httpsPort=8080
+httpsPort=443
 ```
 
 if the GTPS server has `type2|1`, make it usingNewPacket to 1, if not, set it 0
