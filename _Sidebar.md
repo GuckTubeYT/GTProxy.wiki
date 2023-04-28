@@ -26,3 +26,4 @@
 - [How to Add Custom Commands](https://github.com/GuckTubeYT/GTProxy/wiki/How-to-Add-Custom-Commands)
 - [How to Send your own OnPacket](https://github.com/GuckTubeYT/GTProxy/wiki/How-to-Send-your-own-OnPacket)
 - [How to Send raw packet](https://github.com/GuckTubeYT/GTProxy/wiki/How-to-send-raw-packet)
+- [How to join Growtopia Private Server using GTProxy](https://github.com/GuckTubeYT/GTProxy/wiki/How-to-join-Growtopia-Private-Server-using-GTProxy)
