@@ -14,6 +14,13 @@
 
 **Configuration File**
 - [Default Configuration File](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#default-configuration-file)
+- [usingServerData](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#usingserverdata)
+- [serverDataIP](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#serverdataip)
+- [manualIP](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#manualip)
+- [manualPort](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#manualport)
+- [manualMeta](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#manualmeta)
+- [usingNewPacket](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#usingnewpacket)
+- [httpsPort](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#httpsport)
 
 **GTProxy Tutorial**
 - [How to Add Custom Commands](https://github.com/GuckTubeYT/GTProxy/wiki/How-to-Add-Custom-Commands)
