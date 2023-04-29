@@ -10,7 +10,7 @@
 **Connecting to GTProxy**
 - [Windows](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#windows)
 - [Linux](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#linux)
-- [Android (Without root)](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#android-without-root)
+- [Android](https://github.com/GuckTubeYT/GTProxy/wiki/Connecting-to-GTProxy#android)
 
 **Configuration File**
 - [Default Configuration File](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#default-configuration-file)
