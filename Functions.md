@@ -38,7 +38,7 @@ Hello World
 function = `char* CatchMessage(const char *message, ...)`
 
 What is it for? this is for format to string
-so, if you want to join the string using format, and you want to return it to string, you can use CatchMessage
+so, if you want to join the string using format, and you want to return it to string, you can use CatchMessage()
 Example
 
 ```
