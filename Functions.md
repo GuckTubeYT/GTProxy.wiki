@@ -15,3 +15,20 @@ in this page, i will give you information about functions in GTProxy
 - `int32_t protonHash(const char* data)`
 
 ## strplit()
+
+function = `char** strsplit(const char* s, const char* delim, size_t* nb)`
+
+what is this for? this is for split the string
+
+Example
+
+```
+char** split = strsplit("Hello World", " ", 0);
+int a = 0;
+while(split[a]) printf("%s ", split[a++]);
+```
+
+Output
+```
+Hello World 
+```
