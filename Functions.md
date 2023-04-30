@@ -72,3 +72,43 @@ Output
 ```
 World
 ```
+
+## arrayJoin()
+
+function = `char* arrayJoin(char** array, char* joinVal, char autoRemove)`
+
+What is it for? this is for join the array, into string<br>
+if you set autoRemove to 1, if the array is empty, the arrayJoin will not put empty array to the result
+
+Example (autoRemove = 0)
+```
+char** split = strsplit("Hello Hi World", " ", 0);
+char* result = arrayJoin(split, " ", 0);
+
+printf("%s\n", result);
+
+free(split);
+free(result);
+```
+
+Output
+```
+Hello Hi World 
+```
+
+Example (autoRemove = 1)
+```
+char** split = strsplit("Hello Hi World", " ", 0);
+split[1] = ""; // "Hi" -> empty
+char* result = arrayJoin(split, " ", 1);
+
+printf("%s\n", result);
+
+free(split);
+free(result);
+```
+
+Output
+```
+Hello World 
+```
