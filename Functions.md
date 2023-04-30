@@ -3,7 +3,7 @@ in this page, i will give you information about functions in GTProxy
 # Utils Function
 ## Utils Function list
 - [`char** strsplit(const char* s, const char* delim, size_t* nb)`](https://github.com/GuckTubeYT/GTProxy/wiki/Functions/#strplit)
-- `char* CatchMessage(const char *message, ...)`
+- [`char* CatchMessage(const char *message, ...)`](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#catchmessage)
 - `int findArray(char** array, char* val)`
 - `char* arrayJoin(char** array, char* joinVal, char autoRemove)`
 - `char* generateHex(int len)`
@@ -26,6 +26,7 @@ Example
 char** split = strsplit("Hello World", " ", 0);
 int a = 0;
 while(split[a]) printf("%s ", split[a++]);
+free(split) // if you are using strsplit, dont forget to free()
 ```
 
 Output
@@ -37,8 +38,9 @@ Hello World
 
 function = `char* CatchMessage(const char *message, ...)`
 
-What is it for? this is for format to string
-so, if you want to join the string using format, and you want to return it to string, you can use CatchMessage()
+What is it for? this is for format to string<br>
+so, if you want to join the string using format, and you want to return it to string, you can use `CatchMessage()`
+
 Example
 
 ```
@@ -49,4 +51,24 @@ Output
 
 ```
 Hello World
+```
+
+## findArray()
+function = `int findArray(char** array, char* val)`
+
+what is it for? this is for find the array<br>
+So, if you want to find find the array with string "blabla" (for example), and it will return integer
+
+Example
+
+```
+char* split = strsplit("Hello World", " ", 0);
+printf("%s\n", split[findArray(split, "World")]);
+free(split) // if you are using strsplit, dont forget to free()
+```
+
+Output
+
+```
+World
 ```
