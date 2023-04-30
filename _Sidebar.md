@@ -2,7 +2,8 @@
 - [Home](https://github.com/GuckTubeYT/GTProxy/wiki/)
 
 **Introduction**
-- [Functions](https://github.com/GuckTubeYT/GTProxy/wiki/Functions)
+- [Functions](https://github.com/GuckTubeYT/GTProxy/wiki/Functions)<br>
+  - [Utils Function](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#utils-function)
 
 **Building the Project**
 - [Codeblocks (Windows Version)](https://github.com/GuckTubeYT/GTProxy/wiki/Building-the-Project#codeblocks-windows-version)
