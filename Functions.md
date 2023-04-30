@@ -34,6 +34,8 @@ Output
 Hello World 
 ```
 
+- Back to [Utils Function List](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#utils-function-list)
+
 ## CatchMessage()
 
 function = `char* CatchMessage(const char *message, ...)`
@@ -52,6 +54,8 @@ Output
 ```
 Hello World
 ```
+
+- Back to [Utils Function List](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#utils-function-list)
 
 ## findArray()
 function = `int findArray(char** array, char* val)`
@@ -72,6 +76,8 @@ Output
 ```
 World
 ```
+
+- Back to [Utils Function List](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#utils-function-list)
 
 ## arrayJoin()
 
@@ -112,3 +118,5 @@ Output
 ```
 Hello World 
 ```
+
+- Back to [Utils Function List](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#utils-function-list)
