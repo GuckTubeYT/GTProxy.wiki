@@ -1,7 +1,7 @@
 in this page, i will give you information about functions in GTProxy
 
-## Utils Function
-# Utils Function list
+# Utils Function
+## Utils Function list
 - `char** strsplit(const char* s, const char* delim, size_t* nb)`
 - `char* CatchMessage(const char *message, ...)`
 - `int findArray(char** array, char* val)`
