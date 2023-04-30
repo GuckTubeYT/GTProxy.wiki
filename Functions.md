@@ -6,7 +6,7 @@ in this page, i will give you information about functions in GTProxy
 - [`char* CatchMessage(const char *message, ...)`](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#catchmessage)
 - [`int findArray(char** array, char* val)`](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#findarray)
 - [`char* arrayJoin(char** array, char* joinVal, char autoRemove)`](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#arrayjoin)
-- `char* generateHex(int len)`
+- [`char* generateHex(int len)`](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#generatehex)
 - `char* generateGID()`
 - `char* generateKlv(char* gameVersion, char* hash, char* rid, char* protocol, char isAndroid)`
 - `int findStr(char* str, char* toFind)`
@@ -117,6 +117,22 @@ free(result);
 Output
 ```
 Hello World 
+```
+
+- Back to [Utils Function List](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#utils-function-list)
+
+## GenerateHex()
+
+function = `char* generateHex(int len)`
+
+What is it for? this is for generating hex (2 character 1 len)
+
+Example
+
+```
+char* hex = generateHex(16);
+printf("%s\n", hex);
+free(hex);
 ```
 
 - Back to [Utils Function List](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#utils-function-list)
