@@ -1,6 +1,9 @@
 **Wiki**
 - [Home](https://github.com/GuckTubeYT/GTProxy/wiki/)
 
+**Introduction**
+- [Functions]
+
 **Building the Project**
 - [Codeblocks (Windows Version)](https://github.com/GuckTubeYT/GTProxy/wiki/Building-the-Project#codeblocks-windows-version)
 - [Manual Build (GCC Windows Version)](https://github.com/GuckTubeYT/GTProxy/wiki/Building-the-Project#manual-build-gcc-windows-version)
