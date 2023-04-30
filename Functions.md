@@ -5,7 +5,7 @@ in this page, i will give you information about functions in GTProxy
 - [`char** strsplit(const char* s, const char* delim, size_t* nb)`](https://github.com/GuckTubeYT/GTProxy/wiki/Functions/#strplit)
 - [`char* CatchMessage(const char *message, ...)`](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#catchmessage)
 - [`int findArray(char** array, char* val)`](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#findarray)
-- `char* arrayJoin(char** array, char* joinVal, char autoRemove)`
+- [`char* arrayJoin(char** array, char* joinVal, char autoRemove)`](https://github.com/GuckTubeYT/GTProxy/wiki/Functions#arrayjoin)
 - `char* generateHex(int len)`
 - `char* generateGID()`
 - `char* generateKlv(char* gameVersion, char* hash, char* rid, char* protocol, char isAndroid)`
