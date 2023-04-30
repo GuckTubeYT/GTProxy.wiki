@@ -13,3 +13,5 @@ in this page, i will give you information about functions in GTProxy
 - `char isStr(unsigned char* str, unsigned char* toFind, char isEndLine)`
 - `char includeStr(const unsigned char* str, const unsigned char* toFind, int len)`
 - `int32_t protonHash(const char* data)`
+
+## strplit()
