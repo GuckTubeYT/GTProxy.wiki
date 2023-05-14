@@ -1,15 +1,15 @@
 In this page will show you information about Configuration File (config.conf)
 
 on config.conf, it has
-- usingServerData
-- serverDataIP 
-- manualIP
-- manualPort
-- manualMeta
-- usingNewPacket
-- httpsPort
-- skipGazette
-- isSpoofed
+- [usingServerData](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#usingserverdata)
+- [serverDataIP](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#serverdataip)
+- [manualIP](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#manualip)
+- [manualPort](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#manualport)
+- [manualMeta](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#manualmeta)
+- [usingNewPacket](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#usingnewpacket)
+- [httpsPort](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#httpsport)
+- [skipGazette](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#skipgazette)
+- [isSpoofed](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#isspoofed)
 
 # Default Configuration File
 
@@ -23,6 +23,8 @@ manualPort=17091
 manualMeta=localhost
 usingNewPacket=1
 httpsPort=8080
+skipGazette=1
+isSpoofed=0
 ```
 
 you dont need to create config.conf, because it will automatic create when you dont have config.conf
