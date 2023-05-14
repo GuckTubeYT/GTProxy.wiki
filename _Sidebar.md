@@ -25,6 +25,8 @@
 - [manualMeta](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#manualmeta)
 - [usingNewPacket](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#usingnewpacket)
 - [httpsPort](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#httpsport)
+- [skipGazette](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#skipgazette)
+- [isSpoofed](https://github.com/GuckTubeYT/GTProxy/wiki/Configuration-File#isspoofed)
 
 **GTProxy Tutorial**
 - [How to Add Custom Commands](https://github.com/GuckTubeYT/GTProxy/wiki/How-to-Add-Custom-Commands)
