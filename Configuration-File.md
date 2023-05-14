@@ -8,6 +8,8 @@ on config.conf, it has
 - manualMeta
 - usingNewPacket
 - httpsPort
+- skipGazette
+- isSpoofed
 
 # Default Configuration File
 
@@ -74,3 +76,18 @@ set https server for proxy
 if you are using Laptop/PC, you can use 80
 
 if you are using android, you can use 8080 and using powertunnel
+
+# skipGazette
+
+Value = 0 (false) / 1 (true)
+
+if you are set `skipGazette` to 1 (true), it will skip the gazette, and you can modify your own gazette at [eventServer.c line 192](https://github.com/GuckTubeYT/GTProxy/blob/8693ce7fbad5b45cdfdd3a64fd3624ab8ed74d9b/events/eventServer.c#L192)
+
+# isSpoofed
+
+Value = 0 (false) / 1 (true)
+
+if you are set `isSpoofed` to 0 (false), it will not spoof your login, and you can do login Growtopia if Growtopia update the KLV key
+
+if you are set `isSpoofed` to 1 (true), it will spoof your login, and if the KLV key not updated, you will stuck on `Logging on`
+
