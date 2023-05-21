@@ -8,10 +8,20 @@ onPacketCreate() format
 - D = Integer X
 - f = Float
 
-Example code
+# Example code #1 (Basic On Console Message) 
 ```c
 if (isStr(command[0], "/testconmess")) {
     enet_peerSend(onPacketCreate("ss", "OnConsoleMessage", "Hello World"), clientPeer);
+    break;
+}
+```
+
+# Example code #2 (Concat string using CatchMessage)
+
+```c
+if (isStr(command[0], "/testconmess")) {
+    char* hello = "hello world";
+    enet_peerSend(onPacketCreate("ss", "OnConsoleMessage", CatchMessage("%s World", hello)), clientPeer);
     break;
 }
 ```
